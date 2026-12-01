@@ -1,5 +1,5 @@
 {
   "items": [
-    { "name": "Fake Registration", "priority": 1, "action": "fakereg.sh", "exitmode": "none" }
+    { "name": "Fake Registration", "priority": 1, "action": "/bin/sh /mnt/us/extensions/fakereg/fakereg.sh", "exitmode": "none" }
   ]
 }
