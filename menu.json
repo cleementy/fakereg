@@ -1,0 +1,5 @@
+{
+  "items": [
+    { "name": "Fake Registration", "priority": 1, "action": "fakereg.sh", "exitmode": "none" }
+  ]
+}
