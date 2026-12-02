@@ -2,7 +2,7 @@
 <extension>
   <information>
     <name>FakeReg</name>
-    <version>0.3</version>
+    <version>1.0</version>
     <id>fakereg</id>
   </information>
   <menus>
