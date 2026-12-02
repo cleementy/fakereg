@@ -1,5 +1,12 @@
 {
   "items": [
-    { "name": "Fake Registration", "priority": 1, "action": "/bin/sh /mnt/us/extensions/fakereg/fakereg.sh", "exitmode": "none" }
+    {
+      "name": "FakeReg",
+      "priority": 1,
+      "items": [
+        { "name": "Register (fake)",   "priority": 1, "action": "/bin/sh /mnt/us/extensions/fakereg/fakereg.sh", "exitmode": "none" },
+        { "name": "Unregister (undo)", "priority": 2, "action": "/bin/sh /mnt/us/extensions/fakereg/unreg.sh",   "exitmode": "none" }
+      ]
+    }
   ]
 }
