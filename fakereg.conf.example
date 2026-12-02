@@ -1,0 +1,5 @@
+# Copy to fakereg.conf and edit. fakereg.conf is gitignored.
+DEVICE_NAME="My Kindle 3"
+GIVEN_NAME="Kindle"
+ACCOUNT_NAME="Kindle User"
+EMAIL_PREFIX="kindleuser"   # without @kindle.com
