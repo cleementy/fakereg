@@ -1,25 +1,17 @@
-# fakereg
-(Little KUAL script.)
+# FakeReg
 
-Before using this tool, make sure to check the "fakereg.sh" file before using because you can change the name, device name, and email associated with your Kindle.
+KUAL extension that fakes a registration on a jailbroken Kindle Keyboard (K3, firmware 3.4.x)
+by writing `/var/local/java/prefs/reginfo`, which unlocks Collections and related settings
+without an Amazon account.
 
-Steps
-1. In KUAL, tap Fake Registration.
-2. Restart: hold power ~15s, or Menu → Settings → Menu → Restart.
+## Install
+1. Copy this folder to `/mnt/us/extensions/fakereg/` on the Kindle.
+2. Copy `fakereg.conf.example` to `fakereg.conf` and edit your values (it is gitignored).
+3. In KUAL: FakeReg -> Register (fake). The screen goes white while the UI restarts.
 
+## Notes
+- Keep Wi-Fi off. Connecting can reset the registration.
+- Undo with FakeReg -> Unregister (undo).
+- Tested on one device only. Use at your own risk.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-(Claude Sonnet 5.5 was used to make this)
+Claude Sonnet 5.5 was used to make this project work. Thanks AI :)
